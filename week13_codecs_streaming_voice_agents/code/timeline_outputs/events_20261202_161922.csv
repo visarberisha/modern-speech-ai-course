@@ -1,0 +1,271 @@
+t_seconds,event,turn,text
+1.249,speech_start,1,
+2.519,line_started,1,
+2.519,first_partial,1,Yeah.
+3.031,phrase_end,1,
+4.017,final_transcript,1,Set the time zone
+4.102,response_start,1,Which timezone should I use?
+5.106,first_audio,1,
+7.152,completion,1,
+8.003,speech_start,2,
+8.964,line_started,2,
+8.964,first_partial,2,Please
+9.123,phrase_end,2,
+9.574,final_transcript,2,"Pacific,"
+9.646,response_start,2,"I heard, Pacific,. Use that?"
+10.648,first_audio,2,
+13.903,completion,2,
+14.233,speech_start,3,
+15.234,phrase_end,3,
+15.329,line_started,3,
+15.329,first_partial,3,Yes.
+15.623,final_transcript,3,Yes.
+15.658,response_start,3,"Timezone set to Pacific,."
+16.635,first_audio,3,
+18.784,completion,3,
+20.078,speech_start,4,
+20.994,line_started,4,
+20.994,first_partial,4,Okay
+22.596,phrase_end,4,
+23.381,final_transcript,4,"Wait, which time zone did you set?"
+23.437,response_start,4,Which timezone should I use?
+24.422,first_audio,4,
+26.467,completion,4,
+27.574,speech_start,5,
+28.357,line_started,5,
+28.357,first_partial,5,Yeah
+28.661,phrase_end,5,
+29.364,final_transcript,5,Pacific.
+29.386,response_start,5,"I heard, Pacific.. Use that?"
+30.362,first_audio,5,
+33.443,speech_start,6,
+33.602,completion,5,
+34.359,phrase_end,6,
+34.862,line_started,6,
+34.862,first_partial,6,No.
+34.862,final_transcript,6,No.
+34.901,response_start,6,Leaving the timezone as it is.
+35.880,first_audio,6,
+38.185,completion,6,
+48.329,speech_start,7,
+49.219,line_started,7,
+49.219,first_partial,7,So
+49.897,phrase_end,7,
+50.712,final_transcript,7,Set up wi-fi
+50.745,response_start,7,What's the name of your wifi network?
+51.726,first_audio,7,
+54.482,completion,7,
+54.489,speech_start,8,
+56.126,phrase_end,8,
+56.156,line_started,8,
+56.156,first_partial,8,Giggle and Giggle
+56.965,final_transcript,8,Giggly goo goo baa
+56.997,response_start,8,"I heard, Giggly goo goo baa. Is that right?"
+58.005,first_audio,8,
+61.994,speech_start,9,
+62.025,completion,8,
+62.827,line_started,9,
+62.827,first_partial,9,Yeah
+62.930,phrase_end,9,
+63.413,final_transcript,9,Yes.
+63.447,response_start,9,"Please spell the wifi password, one letter at a time, and say 'done' when finished."
+64.720,first_audio,9,
+69.750,completion,9,
+70.140,speech_start,10,
+71.276,line_started,10,
+71.276,first_partial,10,Do you
+74.571,speech_start,11,
+74.798,phrase_end,10,
+75.884,final_transcript,10,d
+75.884,response_start,10,dee
+76.225,first_audio,10,
+77.508,completion,10,
+77.508,line_started,11,
+77.508,first_partial,11,Yeah.
+77.772,phrase_end,11,
+78.679,final_transcript,11,w
+78.679,response_start,11,double you
+79.055,first_audio,11,
+80.646,completion,11,
+89.530,speech_start,12,
+90.568,phrase_end,12,
+90.790,line_started,12,
+90.790,first_partial,12,Research.
+91.318,final_transcript,12,Reset
+97.160,speech_start,13,
+97.898,phrase_end,13,
+98.450,line_started,13,
+98.450,first_partial,13,Done.
+98.450,final_transcript,13,Done.
+98.450,response_start,13,Would you like to hear it read back?
+99.432,first_audio,13,
+101.672,speech_start,14,
+101.702,completion,13,
+102.555,phrase_end,14,
+102.647,line_started,14,
+102.648,first_partial,14,Yes.
+102.933,final_transcript,14,Yes.
+102.967,response_start,14,I heard: 
+103.944,first_audio,14,
+105.417,completion,14,
+105.417,response_start,14,Apply these changes?
+105.889,first_audio,14,
+107.818,completion,14,
+108.688,speech_start,15,
+109.533,line_started,15,
+109.533,first_partial,15,Yeah
+109.668,phrase_end,15,
+110.190,final_transcript,15,No.
+110.217,response_start,15,"Okay, nothing changed."
+111.199,first_audio,15,
+113.123,completion,15,
+119.506,speech_start,16,
+120.721,line_started,16,
+120.721,first_partial,16,Bye.
+121.048,phrase_end,16,
+121.705,final_transcript,16,Onboard me
+121.720,response_start,16,Let's get you set up.
+122.721,first_audio,16,
+124.540,completion,16,
+124.540,response_start,16,What's the name of your wifi network?
+125.288,first_audio,16,
+128.038,completion,16,
+128.250,speech_start,17,
+129.773,line_started,17,
+129.773,first_partial,17,Kegeligly
+129.776,phrase_end,17,
+130.602,final_transcript,17,Kigali Gunga Bai.
+130.623,response_start,17,"I heard, Kigali Gunga Bai.. Is that right?"
+131.598,first_audio,17,
+135.279,speech_start,18,
+135.500,completion,17,
+136.286,phrase_end,18,
+136.379,line_started,18,
+136.379,first_partial,18,Yes.
+136.779,final_transcript,18,Yes.
+136.812,response_start,18,"Please spell the wifi password, one letter at a time, and say 'done' when finished."
+138.066,first_audio,18,
+143.093,completion,18,
+143.648,speech_start,19,
+144.654,phrase_end,19,
+144.715,line_started,19,
+144.715,first_partial,19,Yeah.
+145.343,final_transcript,19,f
+145.343,response_start,19,eff
+145.670,first_audio,19,
+146.846,completion,19,
+147.850,speech_start,20,
+148.659,line_started,20,
+148.659,first_partial,20,Yeah
+148.899,phrase_end,20,
+149.325,final_transcript,20,a
+149.325,response_start,20,a
+149.567,first_audio,20,
+150.200,completion,20,
+150.852,speech_start,21,
+151.839,phrase_end,21,
+152.145,line_started,21,
+152.145,first_partial,21,k
+152.145,final_transcript,21,k
+152.146,response_start,21,kay
+152.465,first_audio,21,
+153.479,completion,21,
+154.119,speech_start,22,
+155.064,line_started,22,
+155.064,first_partial,22,Yeah.
+155.206,phrase_end,22,
+155.705,final_transcript,22,e
+155.705,response_start,22,ee
+156.029,first_audio,22,
+157.172,completion,22,
+157.827,speech_start,23,
+158.828,phrase_end,23,
+159.177,line_started,23,
+159.177,first_partial,23,P.
+159.641,final_transcript,23,p
+159.641,response_start,23,pee
+159.971,first_audio,23,
+161.263,completion,23,
+161.899,speech_start,24,
+162.778,line_started,24,
+162.778,first_partial,24,Yeah
+162.981,phrase_end,24,
+163.421,final_transcript,24,s
+163.421,response_start,24,ess
+163.735,first_audio,24,
+164.987,completion,24,
+165.571,speech_start,25,
+166.357,line_started,25,
+166.879,phrase_end,25,
+166.972,first_partial,25,W.
+167.414,final_transcript,25,w
+167.414,response_start,25,double you
+167.899,first_audio,25,
+169.489,completion,25,
+169.599,speech_start,26,
+170.600,line_started,26,
+170.600,first_partial,26,Okay.
+170.809,phrase_end,26,
+171.449,final_transcript,26,d
+171.450,response_start,26,dee
+171.862,first_audio,26,
+173.139,completion,26,
+173.659,speech_start,27,
+174.757,phrase_end,27,
+174.978,line_started,27,
+174.978,first_partial,27,Done.
+175.330,final_transcript,27,Done.
+175.331,response_start,27,Would you like to hear it read back?
+176.338,first_audio,27,
+178.515,speech_start,28,
+178.608,completion,27,
+179.925,phrase_end,28,
+180.017,line_started,28,
+180.017,first_partial,28,Yeah.
+180.475,final_transcript,28,Yes.
+180.501,response_start,28,I heard: eff a kay ee pee ess double you dee
+181.490,first_audio,28,
+185.653,completion,28,
+185.653,response_start,28,Apply these changes?
+186.169,first_audio,28,
+187.894,speech_start,29,
+188.115,completion,28,
+189.108,phrase_end,29,
+189.143,line_started,29,
+189.143,first_partial,29,Yes.
+189.435,final_transcript,29,Yes.
+189.470,response_start,29,Done. Your wifi is set up.
+190.461,first_audio,29,
+193.754,completion,29,
+193.754,response_start,29,Which timezone should I use?
+194.266,first_audio,29,
+196.299,completion,29,
+201.460,speech_start,30,
+202.546,line_started,30,
+202.546,first_partial,30,See?
+203.668,phrase_end,30,
+204.218,final_transcript,30,Central Eastern Mountain Time.
+204.243,response_start,30,"I heard, Central Eastern Mountain Time.. Use that?"
+205.231,first_audio,30,
+209.356,speech_start,31,
+209.479,completion,30,
+210.308,line_started,31,
+210.308,first_partial,31,Yeah.
+210.318,phrase_end,31,
+210.896,final_transcript,31,Yes.
+210.920,response_start,31,Timezone set to Central Eastern Mountain Time..
+211.950,first_audio,31,
+215.191,completion,31,
+215.191,response_start,31,All done.
+215.629,first_audio,31,
+217.149,completion,31,
+220.112,speech_start,32,
+221.178,line_started,32,
+221.178,first_partial,32,So
+222.352,phrase_end,32,
+222.621,final_transcript,32,Stop this thing.
+227.538,speech_start,33,
+228.801,phrase_end,33,
+228.925,line_started,33,
+228.925,first_partial,33,Exit.
+229.345,final_transcript,33,Exit

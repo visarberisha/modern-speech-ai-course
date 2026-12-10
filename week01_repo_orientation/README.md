@@ -37,11 +37,11 @@ Ask AI for a tentative trace, then verify it:
 
 ### A. Black-box smoke test
 
-Run the smallest provided transcription example on one supplied file and two student-recorded utterances. Record duration, sample rate, transcript, wall-clock time, and hardware. Include one case the system gets wrong.
+Run the smallest provided transcription example on one supplied file and two student-recorded utterances. Record duration, sample rate, transcript, per-word wall-clock time, and hardware. Include one case the system gets wrong.
 
 ### B. Build a verified repository map
 
-Draw a six-to-ten-node trace from the Python example to the C/C++ core and model execution layer. Every arrow must cite a file and symbol. Mark any section you could not verify.
+Draw a six-to-ten-node trace from the Python example to the C/C++ core and model execution layer. Every arrow must cite a file and symbol. Mark any section you could not verify. Suggestion: Have AI create a .vscode/settings.json file to help Intellisense link symbol definitions.
 
 ### C. One safe perturbation
 

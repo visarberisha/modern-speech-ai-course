@@ -14,6 +14,7 @@ When do compact engineered features suffice, and when does a pretrained represen
 ## Read before class
 
 1. Technion, [Speech Processing with Deep Learning](https://keshet.technion.ac.il/lorem-ipsum-dolor-sit-amet-consectetur-adipiscing-elit/): LPC, representations, and keyword-spotting portions.
+    This webpage only summarizes the coures and does not show material for LPC, representations, and keyword spotting.
 2. SpeechBrain, [What can I do with SpeechBrain?](https://speechbrain.readthedocs.io/en/stable/tutorials/basics/what-can-i-do-with-speechbrain.html).
 3. Warden, [Speech Commands: A Dataset for Limited-Vocabulary Speech Recognition](https://arxiv.org/abs/1804.03209).
 

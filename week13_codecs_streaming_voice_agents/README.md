@@ -26,10 +26,10 @@ Moonshine targets include `core/moonshine-streaming-model.cpp`, `core/transcribe
 
 ## Repository questions
 
-1. How many discrete codes are produced per second and at each bandwidth?
-2. What state is retained across streaming chunks?
-3. When can the application emit a partial transcript, final transcript, intent, or synthesized response?
-4. Which latency numbers exclude VAD, network, model loading, LLM generation, or audio playback?
+1. **EnCodec:** How many discrete codes per second does the 24 kHz model produce at each bandwidth (1.5, 3, 6, 12, 24 kbps)?
+2. **Moonshine streaming ASR:** What state carries over from one audio chunk to the next, and when is it reset?
+3. **Moonshine example apps:** What condition triggers each of these: a partial transcript, a final transcript, an intent, and a synthesized response?
+4. **Moonshine benchmark:** Which parts of the latency a user experiences does the reported "Average Latency" leave out (VAD, network, model loading, LLM generation, audio playback)?
 
 ## Exercises
 
