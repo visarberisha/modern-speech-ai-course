@@ -28,7 +28,7 @@ Locate a current pretrained enhancement/separation interface, its recipe, YAML c
 1. Is the model estimating a mask, a waveform, or both?
 2. How does the recipe match estimated sources with references?
 3. Which losses are optimized, and which metrics are only reported?
-4. What data mismatch would likely produce artifacts or suppression of valid speech?
+4. What mismatch in train vs. test data would likely produce artifacts or suppression of valid speech?
 
 ## Exercises
 

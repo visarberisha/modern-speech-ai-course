@@ -1,0 +1,78 @@
+t_seconds,event,turn,text
+2.517,speech_start,1,
+3.632,line_started,1,
+3.632,first_partial,1,So
+4.326,phrase_end,1,
+5.217,final_transcript,1,Set the time zone.
+5.309,response_start,1,Which timezone should I use?
+6.301,first_audio,1,
+8.346,completion,1,
+10.643,speech_start,2,
+11.822,line_started,2,
+11.822,first_partial,2,Sleep.
+12.915,phrase_end,2,
+13.685,final_transcript,2,Central Pacific Oregon time
+13.764,response_start,2,"I heard, Central Pacific Oregon time. Use that?"
+14.748,first_audio,2,
+19.133,completion,2,
+21.316,speech_start,3,
+22.302,line_started,3,
+22.302,first_partial,3,Yeah
+22.365,phrase_end,3,
+23.089,final_transcript,3,Yes.
+23.139,response_start,3,Timezone set to Central Pacific Oregon time.
+24.141,first_audio,3,
+27.585,completion,3,
+27.905,speech_start,4,
+28.867,line_started,4,
+28.867,first_partial,4,Okay.
+29.896,phrase_end,4,
+30.938,final_transcript,4,Reset the time zone
+30.967,response_start,4,Which timezone should I use?
+31.961,first_audio,4,
+34.006,completion,4,
+34.365,speech_start,5,
+35.351,line_started,5,
+35.351,first_partial,5,Hi.
+38.215,speech_start,6,
+38.498,phrase_end,5,
+39.456,final_transcript,5,I am not sure maybe use
+39.486,response_start,5,"I heard, I am not sure maybe use. Use that?"
+40.486,first_audio,5,
+44.423,completion,5,
+44.423,line_started,6,
+44.423,first_partial,6,So
+45.514,phrase_end,6,
+46.060,final_transcript,6,Central time no
+46.093,response_start,6,Leaving the timezone as it is.
+47.091,first_audio,6,
+49.396,completion,6,
+53.545,speech_start,7,
+54.773,line_started,7,
+54.773,first_partial,7,Beautiful.
+56.798,phrase_end,7,
+57.211,final_transcript,7,Use central time
+57.233,response_start,7,Which timezone should I use?
+58.237,first_audio,7,
+60.282,completion,7,
+61.666,speech_start,8,
+62.958,line_started,8,
+62.958,first_partial,8,Scent
+63.804,phrase_end,8,
+64.151,final_transcript,8,Central time please
+64.170,response_start,8,"I heard, Central time please. Use that?"
+65.178,first_audio,8,
+68.924,completion,8,
+69.156,speech_start,9,
+70.136,phrase_end,9,
+70.138,line_started,9,
+70.138,first_partial,9,Yeah.
+70.798,final_transcript,9,Yes.
+70.820,response_start,9,Timezone set to Central time please.
+71.811,first_audio,9,
+74.374,speech_start,10,
+74.533,completion,9,
+75.622,phrase_end,10,
+75.908,line_started,10,
+75.908,first_partial,10,Thanks.
+76.245,final_transcript,10,Exit
